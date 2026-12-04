@@ -1448,5 +1448,25 @@
       "ida": 11,
       "vuelta": 12
     }
+  },
+  {
+    "id": 146,
+    "ronda": 7,
+    "equipo1Id": 121,
+    "equipo2Id": 12,
+    "jornadas": {
+      "ida": 13,
+      "vuelta": 14
+    }
+  },
+  {
+    "id": 147,
+    "ronda": 7,
+    "equipo1Id": 98,
+    "equipo2Id": 45,
+    "jornadas": {
+      "ida": 13,
+      "vuelta": 14
+    }
   }
 ]
